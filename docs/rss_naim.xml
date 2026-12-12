@@ -5,14 +5,26 @@
 <link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
 <description>PCC Status Updates</description>
 <language>bn</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:07:12 +0600</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:26:35 +0600</lastBuildDate>
 <atom:link href="https://mtonmoynbd-ops.github.io/Pcc-Tracker/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>SHORIFUL ISLAM SOURAV - 5/10</title>
+<title>SHORIFUL ISLAM SOURAV - 8/10</title>
 <link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
-<description>Ref: 1BX9278 | 3/10 → 5/10</description>
-<pubDate>Fri, 11 Dec 2026 23:07:12 +0600</pubDate>
-<guid isPermaLink="false">1BX9278-5/10-202612112307</guid>
+<description>Ref: 1BX9278 | 5/10 → 8/10</description>
+<pubDate>Sat, 12 Dec 2026 23:26:35 +0600</pubDate>
+<guid isPermaLink="false">1BX9278-8/10-202612122326</guid>
+</item><item>
+<title>MINAL MOLLAH - 2/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX1JCK | 1/10 → 2/10</description>
+<pubDate>Sat, 12 Dec 2026 23:26:35 +0600</pubDate>
+<guid isPermaLink="false">1BX1JCK-2/10-202612122326</guid>
+</item><item>
+<title>MD JAHER ALI - 7/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX2LLV | 6/10 → 7/10</description>
+<pubDate>Sat, 12 Dec 2026 23:26:35 +0600</pubDate>
+<guid isPermaLink="false">1BX2LLV-7/10-202612122326</guid>
 </item>
 </channel>
 </rss>

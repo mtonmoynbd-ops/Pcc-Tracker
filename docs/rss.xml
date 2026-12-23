@@ -5,20 +5,38 @@
 <link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
 <description>PCC Status Updates</description>
 <language>bn</language>
-<lastBuildDate>Tue, 22 Dec 2026 23:42:44 +0600</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 22:33:19 +0600</lastBuildDate>
 <atom:link href="https://mtonmoynbd-ops.github.io/Pcc-Tracker/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>MOHAMMAD LIYON - 6/10</title>
+<title>JOSNA BEGUM - Pending For payment</title>
 <link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
-<description>Ref: 1BX71KF | 5/10 → 6/10</description>
-<pubDate>Tue, 22 Dec 2026 23:42:44 +0600</pubDate>
-<guid isPermaLink="false">1BX71KF-6/10-202612222342</guid>
+<description>Ref: 1BX7TSF | Draft → Pending For payment</description>
+<pubDate>Wed, 23 Dec 2026 22:33:19 +0600</pubDate>
+<guid isPermaLink="false">1BX7TSF-Pending For payment-202612232233</guid>
 </item><item>
-<title>SUMI BEGUM - 6/10</title>
+<title>MOHAMMAD LIYON - 8/10</title>
 <link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
-<description>Ref: 1BX72JJ | 5/10 → 6/10</description>
-<pubDate>Tue, 22 Dec 2026 23:42:44 +0600</pubDate>
-<guid isPermaLink="false">1BX72JJ-6/10-202612222342</guid>
+<description>Ref: 1BX71KF | 6/10 → 8/10</description>
+<pubDate>Wed, 23 Dec 2026 22:33:19 +0600</pubDate>
+<guid isPermaLink="false">1BX71KF-8/10-202612232233</guid>
+</item><item>
+<title>SUMI BEGUM - 8/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX72JJ | 6/10 → 8/10</description>
+<pubDate>Wed, 23 Dec 2026 22:33:19 +0600</pubDate>
+<guid isPermaLink="false">1BX72JJ-8/10-202612232233</guid>
+</item><item>
+<title>MD RAIHAN - 7/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX5LPK | 6/10 → 7/10</description>
+<pubDate>Wed, 23 Dec 2026 22:33:19 +0600</pubDate>
+<guid isPermaLink="false">1BX5LPK-7/10-202612232233</guid>
+</item><item>
+<title>MD SUJAT MIAH - 7/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX1DYK | 6/10 → 7/10</description>
+<pubDate>Wed, 23 Dec 2026 22:33:19 +0600</pubDate>
+<guid isPermaLink="false">1BX1DYK-7/10-202612232233</guid>
 </item>
 </channel>
 </rss>

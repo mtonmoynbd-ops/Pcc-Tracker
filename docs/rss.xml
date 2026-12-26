@@ -5,14 +5,38 @@
 <link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
 <description>PCC Status Updates</description>
 <language>bn</language>
-<lastBuildDate>Sat, 26 Dec 2026 22:38:45 +0600</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 02:26:19 +0600</lastBuildDate>
 <atom:link href="https://mtonmoynbd-ops.github.io/Pcc-Tracker/rss.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>MORTUZ ALI - Application Rejected</title>
+<title>ABU SUFFIAN SUAIB - 5/10</title>
 <link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
-<description>Ref: 1BX7DC9 | 3/10 → Application Rejected</description>
-<pubDate>Sat, 26 Dec 2026 22:38:45 +0600</pubDate>
-<guid isPermaLink="false">1BX7DC9-Application Rejected-202612262238</guid>
+<description>Ref: 1BX7DPP | 3/10 → 5/10</description>
+<pubDate>Sun, 27 Dec 2026 02:26:19 +0600</pubDate>
+<guid isPermaLink="false">1BX7DPP-5/10-202612270226</guid>
+</item><item>
+<title>MD KABIR KHAN - 5/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX7CRT | 3/10 → 5/10</description>
+<pubDate>Sun, 27 Dec 2026 02:26:19 +0600</pubDate>
+<guid isPermaLink="false">1BX7CRT-5/10-202612270226</guid>
+</item><item>
+<title>MD EBRAHIM - 5/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX4P49 | 3/10 → 5/10</description>
+<pubDate>Sun, 27 Dec 2026 02:26:19 +0600</pubDate>
+<guid isPermaLink="false">1BX4P49-5/10-202612270226</guid>
+</item><item>
+<title>HAPHIJUL ISLAM - 5/10</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX9FP2 | 3/10 → 5/10</description>
+<pubDate>Sun, 27 Dec 2026 02:26:19 +0600</pubDate>
+<guid isPermaLink="false">1BX9FP2-5/10-202612270226</guid>
+</item><item>
+<title>MD SUMON - Application Rejected</title>
+<link>https://mtonmoynbd-ops.github.io/Pcc-Tracker/</link>
+<description>Ref: 1BX9FM3 | 3/10 → Application Rejected</description>
+<pubDate>Sun, 27 Dec 2026 02:26:19 +0600</pubDate>
+<guid isPermaLink="false">1BX9FM3-Application Rejected-202612270226</guid>
 </item>
 </channel>
 </rss>
